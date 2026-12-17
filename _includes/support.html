@@ -1,0 +1,7 @@
+{%- if site.support.monthly_link.size > 0 %}
+<p><a class="btn inline" href="{{ site.support.monthly_link }}" rel="noopener">{{ site.support.monthly_label | default: "Support for $1 / month" }}</a></p>
+{%- endif %}
+{% include tip-button.html inline=true %}
+{%- if site.support.manage_link.size > 0 %}
+<p class="small"><a href="{{ site.support.manage_link }}" rel="noopener">Manage or cancel a subscription</a></p>
+{%- endif %}
