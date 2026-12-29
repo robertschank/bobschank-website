@@ -10,7 +10,7 @@
 #   Example:  title: Mara Builds
 #             description: Furniture and garden structures, made by hand.
 title: Bob Schank
-description: What I'm up to.
+description: Bob Schank's personal website.
 
 # Your site's web address.
 #   url      is what people type to visit you. Start with https:// and leave off the final slash.
@@ -34,7 +34,7 @@ favicon: ""
 #             photo: /assets/profile.jpg
 profile: &profile # (Leave this line as is.)
   name: Bob Schank
-  tagline: A sentence about what you make.
+  tagline: Here's what I'm up to.
   photo: ""
 
 # ---- Menu ----
