@@ -1,5 +1,5 @@
 ---
-title: Building a workbench vise
+title: Robby Berger Sundae Convo
 tags: [woodworking, tools]
 description: A wooden screw vise from scratch.
 # Add one of these lines to show a video:
